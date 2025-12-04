@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+venv/
+.venv/
+
+# SQLite
+task_tracker.db
+*.db
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# Byte-compiled
+*.sqlite3
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
